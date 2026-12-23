@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" fill="none">
+  <rect width="320" height="96" fill="white"/>
+  <text x="160" y="50" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" letter-spacing="4" fill="#0B5F47">MAX<tspan fill="#C69B36">I</tspan>M</text>
+  <line x1="68" y1="60" x2="252" y2="60" stroke="#087A55" stroke-width="1.5"/>
+  <text x="160" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="2.4" fill="#374151">TRADING &amp; CONTRACTING</text>
+</svg>
