@@ -30,6 +30,12 @@ function AppRoutes() {
   const fetchSiteData = useCallback(async () => {
     try {
       const res = await fetch('/api/public/site-data');
+      const contentType = res.headers.get('content-type') || '';
+      if (!contentType.includes('application/json')) {
+        throw new Error(
+          `Backend API server is not responding with JSON (HTTP ${res.status}). Make sure the backend server is published and /api/* requests are routed to it.`,
+        );
+      }
       const json = await res.json();
       if (!res.ok) {
         throw new Error(json.error || 'Unable to load website content.');
